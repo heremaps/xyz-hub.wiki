@@ -1,4 +1,3 @@
-## General
 * HOST_NAME
 * HTTP_PORT
 * INSTANCE_COUNT
