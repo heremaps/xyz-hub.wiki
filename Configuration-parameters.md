@@ -12,7 +12,7 @@
 * INSERT_LOCAL_CONNECTORS
 
 ### PostgreSQL Connector 
-* PSQL_HOST;
+* PSQL_HOST
 
 ## Space and connector storage
 ### PostgreSQL
