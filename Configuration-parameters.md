@@ -1,8 +1,7 @@
-## 
+## General
 * HOST_NAME
 * HTTP_PORT
 * INSTANCE_COUNT
-* INSERT_LOCAL_CONNECTORS
 
 ## Public endpoint
 * XYZ_HUB_PUBLIC_PROTOCOL
@@ -10,6 +9,8 @@
 * XYZ_HUB_PUBLIC_PORT
 
 ## Geodata storage
+* INSERT_LOCAL_CONNECTORS
+
 ### PostgreSQL Connector 
 * PSQL_HOST;
 
