@@ -10,9 +10,6 @@
 ## Geodata storage
 * INSERT_LOCAL_CONNECTORS
 
-### PostgreSQL Connector 
-* PSQL_HOST
-
 ## Space and connector storage
 ### PostgreSQL
 * STORAGE_DB_URL
