@@ -4,7 +4,7 @@ The parameter definitions below follow the pattern: `parameter name - default va
 * __HTTP_PORT__ - _8080_ - The port of the HTTP server.
 * __XYZ_HUB_PUBLIC_ENDPOINT__ - _http://localhost:8080/_ - The public endpoint.
 * __INSTANCE_COUNT__ - _1_ - The initial count of service instances.
-* __INSERT_LOCAL_CONNECTORS__ - true_ - If set to true, the connectors configuration will be populated with connectors defined in `connectors.json.`. Existing connector definitions with the same ID are not overwritten.
+* __INSERT_LOCAL_CONNECTORS__ - _true_ - If set to true, the connectors configuration will be populated with connectors defined in `connectors.json.`. Existing connector definitions with the same ID are not overwritten.
 
 ## Space and connector storage
 
