@@ -1,6 +1,5 @@
-# Configuration parameters
-
 The parameter definitions below follow the pattern: `parameter name - default value - description.`
+
 * __HOST_NAME__ - _127.0.0.1_ - The hostname, which other instance nodes can use to contact the service
 * __HTTP_PORT__ - _8080_ - The port of the HTTP server.
 * __XYZ_HUB_PUBLIC_ENDPOINT__ - _http://localhost:8080/_ - The public endpoint.
